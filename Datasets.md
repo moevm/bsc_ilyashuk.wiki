@@ -1,4 +1,4 @@
-## Датасеты на английском:
+## Датасеты на английском языке:
 
 1. [SAVEE](http://kahlan.eps.surrey.ac.uk/savee/)
 2. [RAVDESS](https://smartlaboratory.org/ravdess/)
